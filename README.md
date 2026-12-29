@@ -9,12 +9,11 @@ This project cleans and prepares the Customer Personality Analysis dataset from 
 | Cleaned data | 2,236 | 27 |
 
 ## Cleaning Steps
-
 ### 1. Duplicate check
-Duplicate records can inflate totals and counts. No duplicate rows were found. 182 rows match an earlier row in every column except the ID, and these were kept because each has a unique customer ID.
+Checked the data using Remove Duplicates in Excel. No duplicate rows were found, so no rows were removed.
 
 ### 2. Invalid birth years
-Removed 3 rows with birth years 1893, 1899 and 1900. The records cover 2012 to 2014, so these customers would have been over 110 years old. The correct values could not be verified.
+Removed 3 rows with birth years 1893, 1899 and 1900. These customers would have been 114 to 121 years old in 2014, which is not realistic. The correct birth years were not available, so the rows were deleted.
 
 ### 3. Invalid income
 Removed 1 row with an income of 666,666, which appears to be a placeholder. The next highest income is 162,397. Other high incomes were kept because they are realistic.
